@@ -1,0 +1,3 @@
+/home/sumanth/stock-tracker/build/CMakeFiles/stock-tracker.dir
+/home/sumanth/stock-tracker/build/CMakeFiles/edit_cache.dir
+/home/sumanth/stock-tracker/build/CMakeFiles/rebuild_cache.dir
